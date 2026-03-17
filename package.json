@@ -41,7 +41,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/user/nano-agents"
+    "url": "https://github.com/guangtouwangba/nano-agents"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.79.0",
